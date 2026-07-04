@@ -1,0 +1,11 @@
+streamlit
+flask
+twilio
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+beautifulsoup4
+requests
+chromadb
+sentence-transformers
